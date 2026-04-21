@@ -1,0 +1,1672 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html
+  lang="ru"
+  xmlns="http://www.w3.org/1999/xhtml"
+  xmlns:v="urn:schemas-microsoft-com:vml"
+  xmlns:o="urn:schemas-microsoft-com:office:office"
+>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Template</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&amp;display=swap"
+      rel="stylesheet"
+    />
+
+    <style type="text/css">
+      /* ----------------- RESET ----------------- */
+      table {
+        border-spacing: 0;
+        mso-cellspacing: 0;
+        mso-padding-alt: 0;
+      }
+
+      td {
+        padding: 0;
+      }
+
+      img {
+        border: 0;
+        display: inline-block;
+      }
+
+      #outlook a {
+        padding: 0;
+      }
+
+      a {
+        text-decoration: none;
+        color: #e8fbfa;
+        font-size: 16px;
+      }
+
+      /* ----------------- СПЕЦИФИЧНЫЕ ДЛЯ МАКЕТА СТИЛИ ----------------- */
+      h1 {
+        font-family: "Dela Gothic One", Inter, Arial, sans-serif;
+        color: #ffffff;
+        font-weight: 400;
+        font-size: 42px;
+        line-height: 107%;
+      }
+
+      h2 {
+        font-family: Arial, sans-serif;
+        font-weight: 700;
+        font-size: 24px;
+        line-height: 117%;
+        color: #303030;
+      }
+
+      p {
+        font-family: Arial, sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 150%;
+        color: #303030;
+      }
+
+      /* ----------------- МОБИЛЬНЫЕ СТИЛИ (БАЗА) ----------------- */
+      .padding-block,
+      [lang~="x-padding-block"] {
+        padding-left: 15px !important;
+        padding-right: 15px !important;
+      }
+
+      .padding-block-little,
+      [lang~="x-padding-block-little"] {
+        padding-left: 7.5px !important;
+        padding-right: 7.5px !important;
+      }
+
+      .logo,
+      [lang~="x-logo"] {
+        padding: 28px 15px !important;
+      }
+
+      .hero,
+      [lang~="x-hero"] {
+        padding: 15px !important;
+      }
+
+      .hero__header,
+      [lang~="x-hero-header"] {
+        display: block !important;
+        min-width: 100% !important;
+      }
+
+      .hero__title,
+      [lang~="x-hero__title"],
+      .hero__description,
+      [lang~="x-hero__description"] {
+        text-align: center !important;
+      }
+
+      .hero__column-image,
+      [lang~="x-hero__column-image"] {
+        max-width: 100% !important;
+      }
+
+      .contacts__main-contacts,
+      [lang~="x-contacts__main-contacts"] {
+        display: block !important;
+        min-width: 100% !important;
+      }
+
+      .contacts__main-contacts-phone,
+      [lang~="x-contacts__main-contacts-phone"] {
+        text-align: center !important;
+      }
+
+      .contacts__soc1als,
+      [lang~="x-contacts__soc1als"] {
+        display: block !important;
+        min-width: 100% !important;
+      }
+
+      /* Колонки — мобильная база: 100% ширины */
+      .two-columns .column,
+      [lang~="x-two-columns"] .column,
+      [lang~="x-two-columns"] [lang~="x-column"] {
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+      .two-columns .column .img,
+      [lang~="x-two-columns"] .column .img,
+      [lang~="x-two-columns"] [lang~="x-column"] .img {
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+
+      .three-columns .column,
+      [lang~="x-three-columns"] .column,
+      [lang~="x-three-columns"] [lang~="x-column"] {
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+      .three-columns .column .img,
+      [lang~="x-three-columns"] .column .img,
+      [lang~="x-three-columns"] [lang~="x-column"] .img {
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+
+      .four-columns .column,
+      [lang~="x-four-columns"] .column,
+      [lang~="x-four-columns"] [lang~="x-column"] {
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+      .four-columns .column .img,
+      [lang~="x-four-columns"] .column .img,
+      [lang~="x-four-columns"] [lang~="x-column"] .img {
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+
+      br {
+        display: none !important;
+      }
+
+      /* ----------------- УЗКИЕ ЭКРАНЫ ----------------- */
+      @media screen and (min-width: 400.98px) {
+        br {
+          display: inline !important;
+        }
+      }
+
+      /* ----------------- ДЕСКТОПНЫЕ СТИЛИ ----------------- */
+      @media screen and (min-width: 600.98px) {
+        .padding-block,
+        [lang~="x-padding-block"] {
+          padding-left: 30px !important;
+          padding-right: 30px !important;
+        }
+
+        .padding-block-little,
+        [lang~="x-padding-block-little"] {
+          padding-left: 21.5px !important;
+          padding-right: 21.5px !important;
+        }
+
+        .logo,
+        [lang~="x-logo"] {
+          padding: 33px 0 26px 30px !important;
+        }
+
+        .hero,
+        [lang~="x-hero"] {
+          padding: 20px 23px 27px 38px !important;
+        }
+
+        .hero__header,
+        [lang~="x-hero-header"] {
+          display: inline-block !important;
+          vertical-align: top !important;
+          min-width: auto !important;
+        }
+
+        .hero__title,
+        [lang~="x-hero__title"],
+        .hero__description,
+        [lang~="x-hero__description"] {
+          text-align: left !important;
+        }
+
+        .hero__column-image,
+        [lang~="x-hero__column-image"] {
+          max-width: 263px !important;
+        }
+
+        .contacts__main-contacts,
+        [lang~="x-contacts__main-contacts"] {
+          display: inline-block !important;
+          min-width: auto !important;
+        }
+
+        .contacts__soc1als,
+        [lang~="x-contacts__soc1als"] {
+          display: inline-block !important;
+          min-width: auto !important;
+        }
+
+        .contacts__main-contacts-phone,
+        [lang~="x-contacts__main-contacts-phone"] {
+          text-align: start !important;
+        }
+
+        /* Сброс мобильной ширины колонок внутри two-columns */
+        .two-columns .column,
+        [lang~="x-two-columns"] .column,
+        [lang~="x-two-columns"] [lang~="x-column"] {
+          width: auto !important;
+          max-width: none !important;
+        }
+        .two-columns .column .img,
+        [lang~="x-two-columns"] .column .img,
+        [lang~="x-two-columns"] [lang~="x-column"] .img {
+          width: auto !important;
+          max-width: 100% !important;
+        }
+      }
+    </style>
+    <!--[if (gte mso 9) | (IE)]>
+      <style type="text/css">
+        table {
+          border-collapse: collapse !important;
+        }
+      </style>
+    <![endif]-->
+
+    <!--[if (gte mso 9) | (IE)]>
+      <xml>
+        <o:OfficeDocumentSettings>
+          <o:AllowPNG />
+          <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+      </xml>
+    <![endif]-->
+  </head>
+  <body
+    style="
+      margin: 0;
+      padding: 0;
+      min-width: 100%;
+      background-color: #ffffff;
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+    "
+  >
+    <!--[if (gte mso 9) | (IE)]>
+      <style type="text/css">
+        body {
+          background-color: #ffffff !important;
+        }
+        body,
+        table,
+        td,
+        p,
+        a {
+          font-family: sans-serif, Arial, Helvetica !important;
+        }
+      </style>
+    <![endif]-->
+
+    <center style="width: 100%; table-layout: fixed; background-color: #ffffff">
+      <div
+        style="
+          max-width: 600px;
+          background-color: #ffffff;
+          box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+        "
+      >
+        <!-- Прехедер -->
+        <div
+          style="
+            font-size: 0;
+            line-height: 1px;
+            mso-line-height-rule: exactly;
+            display: none;
+            max-width: 0;
+            opacity: 0;
+            overflow: hidden;
+            mso-hide: all;
+          "
+        >
+          Письмо реализовал ButtSin
+        </div>
+        <div style="display: none; max-height: 0px; overflow: hidden">
+          &nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+        </div>
+        <!--[if (gte mso 9) | (IE)]>
+          <table width="600" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation">
+          <tr>
+          <td>
+        <![endif]-->
+        <table
+          border="0"
+          cellpadding="0"
+          cellspacing="0"
+          role="presentation"
+          style="
+            background-color: #ffffff;
+            color: #565656;
+            margin: 0;
+            padding: 0;
+            max-width: 600px;
+            width: 100%;
+            font-family:
+              &quot;Dela Gothic One&quot;, &quot;Inter&quot;, Arial, sans-serif;
+          "
+        >
+          <!--Секция логотипа -->
+          <tr>
+            <td>
+              <table
+                class="logo"
+                lang="x-logo"
+                width="100%"
+                border="0"
+                cellpadding="0"
+                cellspacing="0"
+                role="presentation"
+              >
+                <tr>
+                  <td>
+                    <a
+                      href="https://ya.ru"
+                      target="_blank"
+                      rel="noopener"
+                      style="
+                        display: block;
+                        line-height: 0;
+                        text-decoration: none;
+                      "
+                    >
+                      <img
+                        src="https://imageup.ru/img43/5095351/logo.png"
+                        alt="Логотип"
+                        border="0"
+                        width="156"
+                        height="20"
+                        style="display: inline-block"
+                      />
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <!-- конец секции логотипа -->
+
+          <!-- hero-секция -->
+          <tr>
+            <td
+              class="two-columns hero"
+              lang="x-two-columns x-hero"
+              align="center"
+              style="background-color: #ff2963; font-size: 0"
+            >
+              <!--[if (gte mso 9) | (IE)]>
+                <table width="100%" align="center" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                <tr>
+                <td>
+              <![endif]-->
+              <table
+                class="hero__header column"
+                lang="x-hero__header x-column"
+                align="left"
+                border="0"
+                cellpadding="0"
+                cellspacing="0"
+                role="presentation"
+                style="display: block; min-width: 100%"
+              >
+                <tr>
+                  <td>
+                    <table
+                      width="100%"
+                      border="0"
+                      cellpadding="0"
+                      cellspacing="0"
+                      role="presentation"
+                      style="width: 100%; display: inline-block"
+                    >
+                      <tr>
+                        <td>
+                          <h1
+                            class="hero__title"
+                            lang="x-hero__title"
+                            style="
+                              padding: 0 0 19px 0;
+                              margin: 0;
+                              color: #ffffff;
+                              font-weight: 400;
+                              font-size: 42px;
+                              line-height: 107%;
+                              font-family:
+                                &quot;Dela Gothic One&quot;, Arial, sans-serif;
+                            "
+                          >
+                            Тестовое <br />письмо
+                          </h1>
+                          <p
+                            class="hero__description"
+                            lang="x-hero__description"
+                            style="
+                              margin: 0;
+                              font-family: Arial, sans-serif;
+                              font-size: 16px;
+                              line-height: 150%;
+                              color: #ffffff;
+                            "
+                          >
+                            Поможет оценить ваши навыки
+                          </p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+              <!--[if (gte mso 9) | (IE)]>
+                </td>
+                <td>
+              <![endif]-->
+              <table
+                align="right"
+                class="hero__column-image column"
+                lang="x-hero__column-image x-column"
+                border="0"
+                cellpadding="0"
+                cellspacing="0"
+                style="display: inline-block; width: 100%"
+              >
+                <tr>
+                  <td style="color: #ffffff; padding-top: 51px">
+                    <img
+                      class="img"
+                      lang="x-img"
+                      src="https://imageup.ru/img176/5095349/hero.png"
+                      alt=""
+                      border="0"
+                      width="263"
+                      height="190"
+                      style="display: inline-block"
+                    />
+                  </td>
+                </tr>
+              </table>
+              <!--[if (gte mso 9) | (IE)]>
+                </td>
+                </tr>
+                </table>
+              <![endif]-->
+            </td>
+          </tr>
+          <!-- конец hero-секции -->
+
+          <!-- секция описания проблемы -->
+          <tr>
+            <td
+              class="padding-block"
+              lang="x-padding-block"
+              style="
+                padding-top: 10px;
+                padding-bottom: 10px;
+                font-family: Arial, sans-serif;
+                font-weight: 400;
+                font-size: 16px;
+                color: #303030;
+              "
+            >
+              <p style="padding: 14px 0 14px 0; margin: 0; line-height: 150%">
+                Запуск емейл-маркетинга может отнять гору времени, сил и денег,
+                но не дать эффекта: рассылка не приносит выручку, а то и вовсе
+                падает в спам, утягивая за собой важные письма партнёрам.
+              </p>
+              <p style="padding: 0 0 14px 0; margin: 0; line-height: 150%">
+                Часто к такому результату приводят технические ошибки на старте.
+                Они возникают из-за отсутствия опыта, и это нормально.
+              </p>
+            </td>
+          </tr>
+          <!-- конец секции описания проблемы -->
+
+          <!-- секция причин возникновения проблем -->
+          <tr>
+            <td
+              class="three-columns"
+              lang="x-three-columns"
+              align="center"
+              style="padding-bottom: 14px"
+            >
+              <table
+                align="center"
+                class="column"
+                lang="x-column"
+                width="100%"
+                border="0"
+                cellpadding="0"
+                cellspacing="0"
+                role="presentation"
+              >
+                <tr>
+                  <td align="center">
+                    <!--[if (gte mso 9) | (IE)]>
+                      <table width="100%" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                      <tr>
+                      <td width="182.5" valign="top">
+                    <![endif]-->
+
+                    <table
+                      align="center"
+                      class="column padding-block-little"
+                      lang="x-column x-padding-block-little"
+                      border="0"
+                      cellpadding="0"
+                      cellspacing="0"
+                      role="presentation"
+                      style="display: inline-block; vertical-align: top"
+                    >
+                      <tr>
+                        <td align="center">
+                          <table
+                            border="0"
+                            cellpadding="0"
+                            cellspacing="0"
+                            role="presentation"
+                            style="
+                              width: 182.5px;
+                              display: inline-block;
+                              padding: 0 7.5px 7.5px 7.5px;
+                              text-align: start;
+                            "
+                          >
+                            <tr>
+                              <td
+                                style="
+                                  padding: 17px 20px 20px;
+                                  background-color: #f7eedf;
+                                  border-radius: 8px;
+                                "
+                              >
+                                <p
+                                  style="
+                                    min-height: 96px;
+                                    margin: 0;
+                                    font-family: Arial, sans-serif;
+                                    font-size: 16px;
+                                    line-height: 150%;
+                                    color: #303030;
+                                  "
+                                >
+                                  Неподходящая платформа
+                                </p>
+                                <div
+                                  style="
+                                    display: inline-block;
+                                    width: 100%;
+                                    text-align: right;
+                                    padding-top: 4px;
+                                    line-height: 0;
+                                  "
+                                >
+                                  <img
+                                    src="https://imageup.ru/img3/5095352/cross.png"
+                                    alt=""
+                                    width="34"
+                                    height="34"
+                                    border="0"
+                                    style="display: inline-block"
+                                  />
+                                </div>
+                              </td>
+                            </tr>
+                          </table>
+
+                          <!--[if (gte mso 9) | (IE)]></td><td width="182.5" valign="top"><![endif]-->
+
+                          <table
+                            border="0"
+                            cellpadding="0"
+                            cellspacing="0"
+                            role="presentation"
+                            style="
+                              width: 182.5px;
+                              display: inline-block;
+                              padding: 0 7.5px 7.5px 7.5px;
+                              text-align: start;
+                            "
+                          >
+                            <tr>
+                              <td
+                                style="
+                                  padding: 17px 20px 20px;
+                                  background-color: #f7eedf;
+                                  border-radius: 8px;
+                                "
+                              >
+                                <p
+                                  style="
+                                    min-height: 96px;
+                                    margin: 0;
+                                    font-family: Arial, sans-serif;
+                                    font-size: 16px;
+                                    line-height: 150%;
+                                    color: #303030;
+                                  "
+                                >
+                                  Отсутствие цифровых подписей
+                                </p>
+                                <div
+                                  style="
+                                    display: inline-block;
+                                    width: 100%;
+                                    text-align: right;
+                                    padding-top: 4px;
+                                    line-height: 0;
+                                  "
+                                >
+                                  <img
+                                    src="https://imageup.ru/img3/5095352/cross.png"
+                                    alt=""
+                                    width="34"
+                                    height="34"
+                                    border="0"
+                                    style="display: inline-block"
+                                  />
+                                </div>
+                              </td>
+                            </tr>
+                          </table>
+
+                          <!--[if (gte mso 9) | (IE)]></td><td width="182.5" valign="top"><![endif]-->
+
+                          <table
+                            border="0"
+                            cellpadding="0"
+                            cellspacing="0"
+                            role="presentation"
+                            style="
+                              width: 182.5px;
+                              display: inline-block;
+                              padding: 0 7.5px 7.5px 7.5px;
+                              text-align: start;
+                            "
+                          >
+                            <tr>
+                              <td
+                                style="
+                                  padding: 17px 20px 20px;
+                                  background-color: #f7eedf;
+                                  border-radius: 8px;
+                                "
+                              >
+                                <p
+                                  style="
+                                    min-height: 96px;
+                                    margin: 0;
+                                    font-family: Arial, sans-serif;
+                                    font-size: 16px;
+                                    line-height: 150%;
+                                    color: #303030;
+                                  "
+                                >
+                                  Отказ от Double&nbsp;Opt&nbsp;In
+                                </p>
+                                <div
+                                  style="
+                                    display: inline-block;
+                                    width: 100%;
+                                    text-align: right;
+                                    padding-top: 4px;
+                                    line-height: 0;
+                                  "
+                                >
+                                  <img
+                                    src="https://imageup.ru/img3/5095352/cross.png"
+                                    alt=""
+                                    width="34"
+                                    height="34"
+                                    border="0"
+                                    style="display: inline-block"
+                                  />
+                                </div>
+                              </td>
+                            </tr>
+                          </table>
+
+                          <!--[if (gte mso 9) | (IE)]>
+                            </td>
+                            </tr>
+                            <tr>
+                              <td width="182.5" valign="top">
+                          <![endif]-->
+
+                          <table
+                            border="0"
+                            cellpadding="0"
+                            cellspacing="0"
+                            role="presentation"
+                            style="
+                              width: 182.5px;
+                              display: inline-block;
+                              padding: 0 7.5px 7.5px 7.5px;
+                              text-align: start;
+                            "
+                          >
+                            <tr>
+                              <td
+                                style="
+                                  padding: 17px 20px 20px;
+                                  background-color: #f7eedf;
+                                  border-radius: 8px;
+                                "
+                              >
+                                <p
+                                  style="
+                                    min-height: 96px;
+                                    margin: 0;
+                                    font-family: Arial, sans-serif;
+                                    font-size: 16px;
+                                    line-height: 150%;
+                                    color: #303030;
+                                  "
+                                >
+                                  Устаревшая база
+                                </p>
+                                <div
+                                  style="
+                                    display: inline-block;
+                                    width: 100%;
+                                    text-align: right;
+                                    padding-top: 4px;
+                                    line-height: 0;
+                                  "
+                                >
+                                  <img
+                                    src="https://imageup.ru/img3/5095352/cross.png"
+                                    alt=""
+                                    width="34"
+                                    height="34"
+                                    border="0"
+                                    style="display: inline-block"
+                                  />
+                                </div>
+                              </td>
+                            </tr>
+                          </table>
+
+                          <!--[if (gte mso 9) | (IE)]></td><td width="182.5" valign="top"><![endif]-->
+
+                          <table
+                            border="0"
+                            cellpadding="0"
+                            cellspacing="0"
+                            role="presentation"
+                            style="
+                              width: 182.5px;
+                              display: inline-block;
+                              padding: 0 7.5px 7.5px 7.5px;
+                              text-align: start;
+                            "
+                          >
+                            <tr>
+                              <td
+                                style="
+                                  padding: 17px 20px 20px;
+                                  background-color: #f7eedf;
+                                  border-radius: 8px;
+                                "
+                              >
+                                <p
+                                  style="
+                                    min-height: 96px;
+                                    margin: 0;
+                                    font-family: Arial, sans-serif;
+                                    font-size: 16px;
+                                    line-height: 150%;
+                                    color: #303030;
+                                  "
+                                >
+                                  Разные частотность и объём отправок
+                                </p>
+                                <div
+                                  style="
+                                    display: inline-block;
+                                    width: 100%;
+                                    text-align: right;
+                                    padding-top: 4px;
+                                    line-height: 0;
+                                  "
+                                >
+                                  <img
+                                    src="https://imageup.ru/img3/5095352/cross.png"
+                                    alt=""
+                                    width="34"
+                                    height="34"
+                                    border="0"
+                                    style="display: inline-block"
+                                  />
+                                </div>
+                              </td>
+                            </tr>
+                          </table>
+
+                          <!--[if (gte mso 9) | (IE)]></td><td width="182.5" valign="top"><![endif]-->
+
+                          <table
+                            border="0"
+                            cellpadding="0"
+                            cellspacing="0"
+                            role="presentation"
+                            style="
+                              width: 182.5px;
+                              display: inline-block;
+                              padding: 0 7.5px 7.5px 7.5px;
+                              text-align: start;
+                            "
+                          >
+                            <tr>
+                              <td
+                                style="
+                                  padding: 17px 20px 20px;
+                                  background-color: #f7eedf;
+                                  border-radius: 8px;
+                                "
+                              >
+                                <p
+                                  style="
+                                    min-height: 96px;
+                                    margin: 0;
+                                    font-family: Arial, sans-serif;
+                                    font-size: 16px;
+                                    line-height: 150%;
+                                    color: #303030;
+                                  "
+                                >
+                                  Отсутствие аватара отправителя
+                                </p>
+                                <div
+                                  style="
+                                    display: inline-block;
+                                    width: 100%;
+                                    text-align: right;
+                                    padding-top: 4px;
+                                    line-height: 0;
+                                  "
+                                >
+                                  <img
+                                    src="https://imageup.ru/img3/5095352/cross.png"
+                                    alt=""
+                                    width="34"
+                                    height="34"
+                                    border="0"
+                                    style="display: inline-block"
+                                  />
+                                </div>
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                    <!--[if (gte mso 9) | (IE)]>
+                      </td>
+                      </tr>
+                      </table>
+                    <![endif]-->
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <!-- секция привлечения внимания к прехедеру -->
+
+          <tr>
+            <td class="padding-block" lang="x-padding-block">
+              <h2>Отсутствие прехедера в вёрстке</h2>
+            </td>
+          </tr>
+          <tr>
+            <td
+              class="padding-block"
+              lang="x-padding-block"
+              style="text-align: left; padding-bottom: 12px"
+            >
+              <table
+                border="0"
+                cellpadding="0"
+                cellspacing="0"
+                role="presentation"
+              >
+                <tr>
+                  <td align="center" valign="middle">
+                    <p
+                      style="
+                        width: 36px;
+                        height: 36px;
+                        margin: 0;
+
+                        font-family:
+                          &quot;Dela Gothic One&quot;, Arial, sans-serif;
+                        font-size: 22px;
+                        font-weight: 400;
+                        letter-spacing: -0.01em;
+                        color: #ff2963;
+                        line-height: 30px;
+
+                        border-radius: 100%;
+                        background-color: #f7eedf;
+
+                        vertical-align: middle;
+                      "
+                    >
+                      1
+                    </p>
+                  </td>
+                  <td>
+                    <p
+                      style="
+                        margin: 0;
+                        padding-left: 20px;
+
+                        font-family: Arial, sans-serif;
+                        font-weight: 400;
+                        font-size: 16px;
+                        line-height: 150%;
+                        color: #303030;
+                      "
+                    >
+                      Не все бренды уделяют внимание прехедеру.
+                    </p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td
+              class="padding-block"
+              lang="x-padding-block"
+              style="text-align: left; padding-bottom: 12px"
+            >
+              <table
+                border="0"
+                cellpadding="0"
+                cellspacing="0"
+                role="presentation"
+              >
+                <tr>
+                  <td align="center" valign="middle">
+                    <p
+                      style="
+                        width: 36px;
+                        height: 36px;
+                        margin: 0;
+
+                        font-family:
+                          &quot;Dela Gothic One&quot;, Arial, sans-serif;
+                        font-size: 22px;
+                        font-weight: 400;
+                        letter-spacing: -0.01em;
+                        color: #ff2963;
+                        line-height: 30px;
+
+                        border-radius: 100%;
+                        background-color: #f7eedf;
+
+                        vertical-align: middle;
+                      "
+                    >
+                      2
+                    </p>
+                  </td>
+                  <td>
+                    <p
+                      style="
+                        margin: 0;
+                        padding-left: 20px;
+
+                        font-family: Arial, sans-serif;
+                        font-weight: 400;
+                        font-size: 16px;
+                        line-height: 150%;
+                        color: #303030;
+                      "
+                    >
+                      Использовать прехедер или нет — выбор маркетолога.
+                    </p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td
+              class="padding-block"
+              lang="x-padding-block"
+              style="text-align: left; padding-bottom: 18px"
+            >
+              <table
+                border="0"
+                cellpadding="0"
+                cellspacing="0"
+                role="presentation"
+              >
+                <tr>
+                  <td align="center" valign="middle">
+                    <p
+                      style="
+                        width: 36px;
+                        height: 36px;
+                        margin: 0;
+
+                        font-family:
+                          &quot;Dela Gothic One&quot;, Arial, sans-serif;
+                        font-size: 22px;
+                        font-weight: 400;
+                        letter-spacing: -0.01em;
+                        color: #ff2963;
+                        line-height: 30px;
+
+                        border-radius: 100%;
+                        background-color: #f7eedf;
+
+                        vertical-align: middle;
+                      "
+                    >
+                      3
+                    </p>
+                  </td>
+                  <td>
+                    <p
+                      style="
+                        margin: 0;
+                        padding-left: 20px;
+
+                        font-family: Arial, sans-serif;
+                        font-weight: 400;
+                        font-size: 16px;
+                        line-height: 150%;
+                        color: #303030;
+                      "
+                    >
+                      Если не прописать в вёрстке прехедер (в том числе
+                      нулевой), то на его место подтянутся первые слова письма.
+                    </p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <!-- конец секции привлечения внимания к прехедеру -->
+
+          <!-- секция привлечения внимания к тестированию письма -->
+          <tr>
+            <td class="padding-block" lang="x-padding-block">
+              <h2>Отсутствие тестирования писем</h2>
+            </td>
+          </tr>
+          <tr>
+            <td
+              class="padding-block"
+              lang="x-padding-block"
+              style="text-align: left; padding-bottom: 10px"
+            >
+              <table
+                border="0"
+                cellpadding="0"
+                cellspacing="0"
+                role="presentation"
+              >
+                <tr>
+                  <td>
+                    <table
+                      border="0"
+                      cellpadding="0"
+                      cellspacing="0"
+                      role="presentation"
+                      style="
+                        border: 2px solid #f7eedf;
+                        border-radius: 8px;
+                        padding: 22px;
+                      "
+                    >
+                      <tr>
+                        <td valign="top">
+                          <img
+                            src="https://imageup.ru/img261/5095347/bullet.png"
+                            width="36"
+                            height="36"
+                            alt=""
+                            border="0"
+                            style="display: inline-block"
+                          />
+                        </td>
+                        <td>
+                          <p
+                            style="
+                              margin: 0;
+                              padding-left: 20px;
+
+                              font-family: Arial, sans-serif;
+                              font-weight: 400;
+                              font-size: 16px;
+                              line-height: 150%;
+                              color: #303030;
+                            "
+                          >
+                            Со временем скучное тестирование писем начинает
+                            тяготить, и некоторые пропускают этот этап.
+                          </p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td
+              class="padding-block"
+              lang="x-padding-block"
+              style="text-align: left; padding-bottom: 10px"
+            >
+              <table
+                border="0"
+                cellpadding="0"
+                cellspacing="0"
+                role="presentation"
+              >
+                <tr>
+                  <td>
+                    <table
+                      border="0"
+                      cellpadding="0"
+                      cellspacing="0"
+                      role="presentation"
+                      style="
+                        border: 2px solid #f7eedf;
+                        border-radius: 8px;
+                        padding: 22px;
+                      "
+                    >
+                      <tr>
+                        <td valign="top">
+                          <img
+                            src="https://imageup.ru/img261/5095347/bullet.png"
+                            width="36"
+                            height="36"
+                            alt=""
+                            border="0"
+                            style="display: inline-block"
+                          />
+                        </td>
+                        <td>
+                          <p
+                            style="
+                              margin: 0;
+                              padding-left: 20px;
+
+                              font-family: Arial, sans-serif;
+                              font-weight: 400;
+                              font-size: 16px;
+                              line-height: 150%;
+                              color: #303030;
+                            "
+                          >
+                            Плохое отображение снижает эффективность письма и
+                            выдаёт небрежность, которая подрывает доверие к
+                            бренду.
+                          </p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td
+              class="padding-block"
+              lang="x-padding-block"
+              style="text-align: left; padding-bottom: 20px"
+            >
+              <table
+                border="0"
+                cellpadding="0"
+                cellspacing="0"
+                role="presentation"
+              >
+                <tr>
+                  <td>
+                    <table
+                      border="0"
+                      cellpadding="0"
+                      cellspacing="0"
+                      role="presentation"
+                      style="
+                        border: 2px solid #f7eedf;
+                        border-radius: 8px;
+                        padding: 22px;
+                      "
+                    >
+                      <tr>
+                        <td valign="top">
+                          <img
+                            src="https://imageup.ru/img261/5095347/bullet.png"
+                            width="36"
+                            height="36"
+                            alt=""
+                            border="0"
+                            style="display: inline-block"
+                          />
+                        </td>
+                        <td>
+                          <p
+                            style="
+                              margin: 0;
+                              padding-left: 20px;
+
+                              font-family: Arial, sans-serif;
+                              font-weight: 400;
+                              font-size: 16px;
+                              line-height: 150%;
+                              color: #303030;
+                            "
+                          >
+                            Тщательно проверяйте во всех почтовых клиентах
+                            каждое письмо, будь оно первое или энное.
+                          </p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td
+              class="padding-block"
+              lang="x-padding-block"
+              style="text-align: left; padding-bottom: 10px"
+            >
+              <table
+                border="0"
+                cellpadding="0"
+                cellspacing="0"
+                role="presentation"
+                align="center"
+                style="
+                  width: 216px;
+                  height: 60px;
+                  background: #ff2963;
+                  border-radius: 8px;
+                "
+              >
+                <tr>
+                  <td
+                    align="center"
+                    style="
+                      font-weight: 700;
+                      font-size: 16px;
+                      line-height: 60px;
+                      font-family: Arial, sans-serif;
+                    "
+                  >
+                    <a
+                      href="https://ya.ru"
+                      target="_blank"
+                      rel="noopener"
+                      style="
+                        display: block;
+                        color: #ffffff;
+                        text-decoration: none;
+                      "
+                    >
+                      Готово
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <!-- конец секции привлечения внимания к тестированию письма -->
+
+          <!-- секция контактов -->
+          <tr class="contacts" lang="x-contacts">
+            <td
+              class="padding-block"
+              lang="x-padding-block"
+              style="text-align: left; padding-top: 20px; padding-bottom: 22px"
+            >
+              <!-- Верхняя граница -->
+              <table
+                border="0"
+                cellpadding="0"
+                cellspacing="0"
+                role="presentation"
+                style="width: 100%"
+              >
+                <tr>
+                  <td style="border-top: 1px solid #f1f2f5"></td>
+                </tr>
+              </table>
+              <!-- Контакты -->
+              <table
+                class="contacts__body"
+                lang="x-contacts__body"
+                border="0"
+                cellpadding="0"
+                cellspacing="0"
+                role="presentation"
+                style="padding-bottom: 3px; padding-top: 35px; width: 100%"
+              >
+                <tr>
+                  <td class="two-columns" align="center" style="font-size: 0">
+                    <!--[if (gte mso 9) | (IE)]>
+                      <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation">
+                      <tr>
+                      <td>
+                    <![endif]-->
+                    <table
+                      class="contacts__main-contacts column"
+                      lang="x-contacts__main-contacts x-column"
+                      align="left"
+                      border="0"
+                      cellpadding="0"
+                      cellspacing="0"
+                      role="presentation"
+                      style="display: block; min-width: 100%"
+                    >
+                      <tr>
+                        <td>
+                          <table
+                            align="center"
+                            border="0"
+                            cellpadding="0"
+                            cellspacing="0"
+                            role="presentation"
+                          >
+                            <tr>
+                              <td>
+                                <table
+                                  border="0"
+                                  cellpadding="0"
+                                  cellspacing="0"
+                                  role="presentation"
+                                >
+                                  <tr>
+                                    <td
+                                      style="padding-bottom: 8px"
+                                      align="center"
+                                    >
+                                      <a
+                                        href="https://ya.ru"
+                                        target="_blank"
+                                        rel="noopener"
+                                        style="
+                                          display: block;
+
+                                          line-height: 0;
+                                          text-decoration: none;
+                                        "
+                                      >
+                                        <img
+                                          src="https://imageup.ru/img43/5095351/logo.png"
+                                          alt="Логотип"
+                                          border="0"
+                                          width="156"
+                                          height="20"
+                                          style="
+                                            display: block;
+
+                                            font-family: Arial, sans-serif;
+                                            font-weight: 400;
+                                            font-size: 16px;
+                                            line-height: 150%;
+                                            color: #9ca9b5;
+                                          "
+                                        />
+                                      </a>
+                                    </td>
+                                  </tr>
+                                  <tr>
+                                    <td
+                                      align="center"
+                                      style="padding-bottom: 8px"
+                                    >
+                                      <a
+                                        class="contacts__main-contacts-phone column"
+                                        lang="x-contacts__main-contacts-phone x-column"
+                                        href="tel:+78008008080"
+                                        style="
+                                          display: block;
+
+                                          font-family: Arial, sans-serif;
+                                          font-weight: 400;
+                                          font-size: 16px;
+                                          line-height: 150%;
+                                          color: #9ca9b5;
+                                          text-decoration: none;
+                                          text-align: center;
+                                        "
+                                      >
+                                        8 800 800 80 80
+                                      </a>
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                    <!--[if (gte mso 9) | (IE)]>
+                      </td>
+                      <td>
+                    <![endif]-->
+                    <table
+                      class="contacts__soc1als column"
+                      lang="x-contacts__soc1als x-column"
+                      align="right"
+                      border="0"
+                      cellpadding="0"
+                      cellspacing="0"
+                      role="presentation"
+                      style="display: block; min-width: 100%"
+                    >
+                      <tr>
+                        <td>
+                          <table
+                            align="center"
+                            border="0"
+                            cellpadding="0"
+                            cellspacing="0"
+                            role="presentation"
+                          >
+                            <tr>
+                              <td>
+                                <table
+                                  border="0"
+                                  cellpadding="0"
+                                  cellspacing="0"
+                                  role="presentation"
+                                >
+                                  <tr>
+                                    <td style="padding-right: 20px">
+                                      <a
+                                        href="https://ya.ru"
+                                        target="_blank"
+                                        rel="noopener"
+                                        style="text-decoration: none"
+                                      >
+                                        <table
+                                          border="0"
+                                          cellpadding="0"
+                                          cellspacing="0"
+                                          role="presentation"
+                                          style="
+                                            width: 45px;
+                                            height: 45px;
+                                            background-color: #f7eedf;
+                                            border-radius: 50%;
+                                          "
+                                        >
+                                          <tr>
+                                            <td align="center" valign="middle">
+                                              <img
+                                                src="https://imageup.ru/img69/5095353/vk.png"
+                                                width="30"
+                                                height="16"
+                                                alt="ВК"
+                                                border="0"
+                                                style="
+                                                  display: block;
+
+                                                  font-family:
+                                                    Arial, sans-serif;
+                                                  font-weight: 400;
+                                                  font-size: 16px;
+                                                  line-height: 16px;
+                                                  color: #9ca9b5;
+                                                "
+                                              />
+                                            </td>
+                                          </tr>
+                                        </table>
+                                      </a>
+                                    </td>
+                                    <td>
+                                      <a
+                                        href="https://ya.ru"
+                                        target="_blank"
+                                        rel="noopener"
+                                        style="text-decoration: none"
+                                      >
+                                        <table
+                                          border="0"
+                                          cellpadding="0"
+                                          cellspacing="0"
+                                          role="presentation"
+                                          style="
+                                            width: 45px;
+                                            height: 45px;
+                                            background-color: #f7eedf;
+                                            border-radius: 50%;
+                                          "
+                                        >
+                                          <tr>
+                                            <td align="center" valign="middle">
+                                              <img
+                                                src="https://imageup.ru/img154/5095354/tg.png"
+                                                width="25"
+                                                height="21"
+                                                alt="ТГ"
+                                                border="0"
+                                                style="
+                                                  display: block;
+
+                                                  font-family:
+                                                    Arial, sans-serif;
+                                                  font-weight: 400;
+                                                  font-size: 16px;
+                                                  line-height: 16px;
+                                                  color: #9ca9b5;
+                                                "
+                                              />
+                                            </td>
+                                          </tr>
+                                        </table>
+                                      </a>
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                    <!--[if (gte mso 9) | (IE)]>
+                      </td>
+                      </tr>
+                      </table>
+                    <![endif]-->
+                  </td>
+                </tr>
+              </table>
+              <!-- Нижняя граница -->
+              <table
+                border="0"
+                cellpadding="0"
+                cellspacing="0"
+                role="presentation"
+                style="width: 100%"
+              >
+                <tr>
+                  <td
+                    style="
+                      padding-bottom: 3px;
+                      border-bottom: 1px solid #f1f2f5;
+                    "
+                  ></td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <!-- конец секции контактов -->
+
+          <!-- секция благодарностей -->
+          <tr>
+            <td
+              class="padding-block"
+              lang="x-padding-block"
+              style="padding-bottom: 40px"
+            >
+              <p
+                style="
+                  margin: 0;
+
+                  font-family: &quot;Helvetica Neue&quot;, sans-serif;
+
+                  letter-spacing: 0.01em;
+                  font-weight: 400;
+                  font-size: 12px;
+                  line-height: 133%;
+                  color: #9ca9b5;
+                "
+              >
+                Вы получили это письмо, потому что вы были подписаны на нас в
+                этом году, за что вам большое спасибо!<br />
+                Если вы хотите отписаться —
+                <a
+                  href="https://ya.ru"
+                  style="
+                    letter-spacing: 0.01em;
+                    font-weight: 400;
+                    font-size: 12px;
+                    line-height: 133%;
+                    color: #9ca9b5;
+                    text-decoration: underline;
+                    text-decoration-skip-ink: none;
+                  "
+                >
+                  отпишитесь</a
+                >.
+              </p>
+            </td>
+          </tr>
+          <!-- конец секции благодарностей -->
+        </table>
+        <!--[if (gte mso 9) | (IE)]>
+          </td>
+          </tr>
+          </table>
+        <![endif]-->
+      </div>
+    </center>
+    <!--
+
+
+    ⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⣿⣶⣄⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+    ⠀⠀⠀⠀⠀⠀⠀⢀⣴⣿⣿⣿⣿⣿⣿⣿⣿⣿⣶⣦⣄⣀⡀⣠⣾⡇⠀⠀⠀⠀
+    ⠀⠀⠀⠀⠀⠀⣴⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠀⠀
+    ⠀⠀⠀⠀⢀⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠿⠿⢿⣿⣿⡇⠀⠀⠀⠀
+    ⠀⣶⣿⣦⣜⣿⣿⣿⡟⠻⣿⣿⣿⣿⣿⣿⣿⡿⢿⡏⣴⣺⣦⣙⣿⣷⣄⠀⠀⠀
+    ⠀⣯⡇⣻⣿⣿⣿⣿⣷⣾⣿⣬⣥⣭⣽⣿⣿⣧⣼⡇⣯⣇⣹⣿⣿⣿⣿⣧⠀⠀
+    ⠀⠹⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠸⣿⣿⣿⣿⣿⣿⣿⣷
+
+
+    -->
+  </body>
+</html>
